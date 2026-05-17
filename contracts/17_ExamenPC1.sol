@@ -13,7 +13,7 @@ contract Universidad258682 {
 
     Estudiante[] public estudiantes;
 
-    // Punto 3-c: atributo address con el valor del contrato desplegado (punto 2-e)
+    // Punto 3-c: atributo address con el valor del contrato desplegado (punto 2-e) .
     address public dirContrato = 0xA6D26090a198B63Dc29712370F2f66ACfffdaEF1;
 
     constructor() {
